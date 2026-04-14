@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "description": "Node + Express + MongoDB backend",
   "main": "src/app.js",
-  "types": "module",
+  "type": "module",
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "node src/index.js"
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mongoose": "^9.4.1",
